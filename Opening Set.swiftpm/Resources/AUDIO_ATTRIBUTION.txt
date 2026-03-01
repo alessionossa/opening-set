@@ -1,0 +1,13 @@
+Bundled sample audio attribution
+
+Tracks:
+- Play House - EDM or Something
+- Play House - Say Sorry
+
+Artist:
+- Play House
+- YouTube channel: https://www.youtube.com/channel/UCN60LjSYTv1BV3Yiw1cIwJA
+
+License:
+CC0 1.0 Universal (Public Domain Dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
